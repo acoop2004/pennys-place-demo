@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-bento-cream: #FAF9F6;
+  --color-bento-green: #4A7C59;
+  --color-bento-dark: #1A3A3A;
+  --color-bento-olive: #6B705C;
+  --color-bento-lightgreen: #E9EDC9;
+  --color-bento-sage: #CCD5AE;
+  --color-bento-yellow: #FEFAE0;
+  --color-bento-sand: #D4A373;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF9F6;
+}
+
+/* Custom scrollbars matching the Bento Sage feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 124, 89, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 124, 89, 0.5);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Penny's Place Pet Sitting",
+  "description": "A modern, professional website for Penny's Place Pet Sitting, featuring an interactive booking calendar, pet services pricing, customer testimonials, and an elegant contact form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
